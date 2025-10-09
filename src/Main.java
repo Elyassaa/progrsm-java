@@ -1,5 +1,38 @@
 public class Main {
     public static void main(String[] args) {
+    quizGame.main();
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 //        System.out.print("Hello and welcome!\n");
 //       // System.out.println(average(2,3,4));
 //        String[] fruits ={"Apple", "banana", "Orange"};
@@ -33,6 +66,3 @@ public class Main {
         }
         return sum / numbers.length;
         }*/
-        quizGame.main();
-}
-}
